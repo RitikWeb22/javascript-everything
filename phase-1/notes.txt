@@ -1,0 +1,131 @@
+introduction - 
+JavaScript (JS) is a programming language used to make web pages interactive and dynamic.
+
+It works inside the browser — along with HTML & CSS.
+
+Example: buttons working, popups, forms, animations, etc. all need JS.
+
+
+
+why it is important
+
+It adds life to a web page (makes it interactive).
+
+You can control HTML & CSS using JS.
+
+It can validate forms before submission.
+
+Helps in creating web apps, games, and servers.
+
+It’s used in frontend + backend (Node.js).
+
+
+
+
+
+script tag use karke attach krna hai js ko 
+there is three way inline , external,internal js. 
+
+inline
+<button onclick="alert('Hello!')">Click Me</button>
+Internal Script
+ <script>
+      console.log("JS is running!");
+      alert("Welcome to JavaScript");
+    </script>
+
+    External JS
+    <script src="script.js"></script>
+
+
+
+js ko browser mein run krna 
+Open your HTML file in Chrome or any browser.
+
+Right click → Inspect → Console tab.
+
+Write JS code there or check your console.log() output.
+
+
+var let const
+
+### 🟡 `var`
+
+&#x20;
+
+* Variables declared with `var` are **function-scoped** (or **globally scoped** if declared outside a function).
+
+* They are **stored in the** **`window`** **object** in browsers.
+
+* You can **redeclare and reassign** them without any error.
+
+✅ **Example:**
+
+```
+var a = 13;
+var a = 15; // ✅ No error, redeclaration allowed
+console.log(a); // 15
+```
+
+***
+
+### 🔵 `let`
+
+* `let` is **block-scoped** (only accessible inside `{}` where it is defined).
+
+* It is **not stored in the** **`window`** **object**.
+
+* You **cannot redeclare** the same variable in the same scope,\
+  but you **can reassign** (change its value).
+
+✅ **Example:**
+
+```
+let a = 15;
+// let a = 20; ❌ Error: redeclaration not allowed
+a = 33; // ✅ allowed (reassignment)
+console.log(a); // 33
+```
+
+***
+
+### 🔴 `const`
+
+* `const` is also **block-scoped**.
+
+* It must be **initialized at the time of declaration**.
+
+* You **cannot redeclare or reassign** it — its value is fixed.
+
+✅ **Example:**
+
+```
+const a = 15;
+// a = 20; ❌ Error: cannot reassign a constant
+console.log(a); // 15
+```
+
+
+console ... prompt alert
+console.log("Hello"); → prints in console
+
+alert("Hi!"); → popup message
+
+prompt("Enter your name"); → takes user input
+
+confirm("Are you sure?"); → yes/no box
+
+string kya hoti hai
+
+A string is text written inside quotes.
+
+
+slice template strings split replace includes
+
+| Method                  | Work                  | Example                         | Output              |
+| ----------------------- | --------------------- | ------------------------------- | ------------------- |
+| `.length`               | Counts letters        | `"Hello".length`                | 5                   |
+| `.slice(start, end)`    | Cuts part of string   | `"Hello".slice(0,3)`            | `"Hel"`             |
+| `.split(" ")`           | Breaks into array     | `"I love JS".split(" ")`        | `["I","love","JS"]` |
+| `.replace("old","new")` | Replaces text         | `"Hi JS".replace("JS","World")` | `"Hi World"`        |
+| `.includes("word")`     | Checks if text exists | `"JavaScript".includes("Java")` | `true`              |

@@ -1,0 +1,16 @@
+DOM -> Document object model , website pr jo bhi dekhta hai sab dom hai 
+
+Event and Event Handling
+Forms And Form Validation
+Timers And Intervals
+localStorage,sessionStorage,And Cookies
+Practice Questions 
+
+
+// dom manipulation what you learn need
+// html se element select karna
+// text badalna
+// html badalna
+// css  badalna
+// attribute
+// event listeners
